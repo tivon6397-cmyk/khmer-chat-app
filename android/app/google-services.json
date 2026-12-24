@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "406432283294",
+    "project_id": "khmer-chat-app",
+    "storage_bucket": "khmer-chat-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:406432283294:android:48054fc97eabe68b35598f",
+        "android_client_info": {
+          "package_name": "com.khmerchat.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQbelAVjVM655YkmgQyTGgXR8_D8iuzr0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
