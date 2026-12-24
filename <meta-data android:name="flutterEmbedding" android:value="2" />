@@ -1,0 +1,16 @@
+    <application
+        android:label="Khmer Chat"
+        android:name="${applicationName}"
+        android:icon="@mipmap/ic_launcher">
+        <activity
+            android:name=".MainActivity"
+            ... >
+            ...
+        </activity>
+
+        <!-- បន្ថែមបន្ទាត់នេះចូល -->
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2" />
+    </application>
+    
